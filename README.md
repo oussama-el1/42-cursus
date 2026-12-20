@@ -1,8 +1,11 @@
-# 42 Common Core: the first projects
+# 42 Common Core: early C projects
 
-The C projects from the first circles of the 42 Common Core at 1337 (2024–2025). Each one is written from
-scratch under the 42 Norm: no external libraries beyond the few system calls the subject allows, and no
-memory leaks.
+A selection of the C projects from the first circles of the 42 Common Core at 1337 (2024–2025). Each one is
+written from scratch under the 42 Norm: no external libraries beyond the few system calls the subject
+allows, and no memory leaks.
+
+This is not the whole cursus: projects such as the C++ modules and NetPractice are not in this repository,
+and the larger projects have their own repositories (listed at the end).
 
 | Project | What it is |
 |---|---|
