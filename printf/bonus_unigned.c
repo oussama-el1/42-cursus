@@ -34,7 +34,7 @@ static int	handle_padding_and_sign(unsigned int num, t_flags *flags,
 
 	printed = 0;
 	sign = 0;
-	if ((flags->plus && num > 0) || (flags->space && num >= 0))
+	if ((flags->plus && num > 0) || flags->space)
 		sign = 1;
 	if (flags->zero && !flags->precision)
 	{
